@@ -1,0 +1,14 @@
+# Build output and editor state
+.pio/
+.vscode/
+.DS_Store
+
+# Secrets: Wi-Fi and the cube key live only in the cube's NVS, never in the repo
+src/secrets.h
+firmware/src/secrets.h
+**/secrets.h
+.env
+.env.*
+
+# Host test output
+firmware/hosttest/out/
