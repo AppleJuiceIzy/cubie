@@ -1,14 +1,12 @@
-# Cubie™: flip it to track your time
+# Cubie™ (sponsored by Lovable)
 
 A little desk cube with googly eyes. Flip the side for what you're doing up, and it keeps track of your time for you.
 
-<!-- ![Flipping Cubie between faces](docs/images/cubie-flip.gif) -->
-> 🎬 *GIF coming soon: Cubie flipping between faces (`docs/images/cubie-flip.gif`).*
 
 ## How it works
 
 1. **Flip a face up**: study, gym, edit, break or social.
-2. **Cubie answers**: the LEDs glow that face's colour, the motor buzzes, and the eyes look happy.
+2. **Cubie answers**: the LEDs glow that face's colour and the vibration the motor buzzes
 3. **Sessions sync**: over Bluetooth when the web app is open, or over Wi-Fi whenever the cube sees a network it knows.
 4. **See your stats** in the watercolour journal at **[cubiefocus.lovable.app](https://cubiefocus.lovable.app)**.
 
@@ -147,6 +145,6 @@ Cubie™ © 2026 Izyan Ali.
 - Code (firmware/): PolyForm Noncommercial 1.0.0 — see LICENSE.
 - Build guide, wiring, CAD/STL files and Cubie artwork: CC BY-NC-SA 4.0 — see LICENSE-hardware.
 
-You're welcome to build, modify and share Cubie for personal and educational use. Selling Cubie, kits, products or services based on this code, these files or the Cubie name/character requires a commercial license. Get in touch: YOUR@EMAIL.com
+You're welcome to build, modify and share Cubie for personal and educational use. Selling Cubie, kits, products or services based on this code, these files or the Cubie name/character requires a commercial license. Get in touch: izyanali180@gmail.com
 
 Third-party libraries keep their own licenses.
