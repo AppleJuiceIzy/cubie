@@ -2,6 +2,8 @@
 
 A little desk cube with googly eyes. Flip the side for what you're doing up, and it keeps track of your time for you.
 
+<img width="7008" height="4672" alt="DSC04660" src="https://github.com/user-attachments/assets/11bef269-1961-4ebd-9b6e-eee48320671d" />
+
 
 ## How it works
 
